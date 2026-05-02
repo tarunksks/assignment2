@@ -1,4 +1,4 @@
-# 📘 CertifyMe — Full Stack Intern Assessment
+
 
 ---
 
